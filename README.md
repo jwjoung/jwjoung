@@ -14,6 +14,7 @@
 - Building with **Python**, **Docker**, and **Generative AI**
 - Turning manual toil into self-healing, observable systems
 - Based in South Korea
+- Writing about cloud operations, AX, and AI fundamentals (in Korean) at **[jwjoung.github.io](https://jwjoung.github.io/)**
 
 ---
 
